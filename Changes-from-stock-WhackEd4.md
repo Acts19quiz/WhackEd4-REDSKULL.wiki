@@ -15,7 +15,7 @@ Update AboutDialogBase.
 TODO: Change version numbers.<br/>
 Add "-REDSKULL" to "OutputBaseFilename".
 
-\res\logo.png
+\res\logo.png<br/>
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".<br/>
 TODO: Change version numbers.<br/>
