@@ -1,4 +1,4 @@
-Files changed from stock WhackEd 1.2.0
+## Files changed from stock WhackEd 1.2.0
 
 \build-release-package.cmd
 >"Inno Setup 5" to "Inno Setup 6"<br/>Add "-REDSKULL" to 7-zip instructions.
