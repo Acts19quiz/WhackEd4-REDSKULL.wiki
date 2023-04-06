@@ -1,4 +1,4 @@
-## Files changed from stock WhackEd 1.2.2.5
+## Files changed from stock WhackEd 1.2.2(.5)
 
 \build-release-package.cmd
 >TODO: Change version numbers.<br/>
@@ -6,9 +6,12 @@ Change "set build_pat" and "set python_interpreter" from Python 3.7 to 2.7.<br/>
 "Inno Setup 5" to "Inno Setup 6"<br/>
 Add "-REDSKULL" to 7-zip instructions.
 
+\README.md<br/>
 \whacked4.fbp
 >Add " REDSKULL" to three different cases of "WhackEd4" (all but the first one).<br/>
-Update AboutDialogBase.
+Update AboutDialogBase.<br/>
+Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
+Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
@@ -20,6 +23,10 @@ Add "-REDSKULL" to "OutputBaseFilename".
 >Add " REDSKULL" to "APP_NAME = ".<br/>
 TODO: Change version numbers.<br/>
 Set "APP_BETA" to False.
+
+\src\whacked4\ui\statesframe.py
+>Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
+Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).
 
 \src\whacked4\ui\windows.py
 >Rebuilt with wxFormBuilder v3.9.0.
