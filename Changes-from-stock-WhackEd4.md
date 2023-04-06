@@ -1,5 +1,5 @@
 Files changed from stock WhackEd 1.2.0
-------------
+
 \build-release-package.cmd
 >"Inno Setup 5" to "Inno Setup 6"<br/>Add "-REDSKULL" to 7-zip instructions.
 
@@ -26,11 +26,8 @@ Files changed from stock WhackEd 1.2.0
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".
 
-\src\whacked4\dehacked\table.py
->Add 1.2.3's "Thing name edit only" fix.
-
 \src\whacked4\ui\windows.py
 >Rebuilt with wxFormBuilder v3.6.0.
 
 \src\whacked4\ui\editors\statesframe.py
->Add 1.2.3's square Lit character from the States table.
+>!!Add 1.2.3's square Lit character from the States table.
