@@ -1,3 +1,5 @@
+## Files changed from stock WhackEd 1.2.2.5
+
 ## Files changed from stock WhackEd 1.2.0
 
 \build-release-package.cmd
