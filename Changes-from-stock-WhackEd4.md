@@ -27,6 +27,9 @@ Set "APP_BETA" to False.
 \src\whacked4\settingshandler.py
 >Add in [the blank](https://github.com/GitExl/WhackEd4/commit/21e0691df86c37eae57668121c705ec17f3de3d3) [settings.json fix](https://github.com/GitExl/WhackEd4/commit/ef0451cd2044aea2dab4f9d445febbe18738efeb).
 
+\src\whacked4\ui\mainwindow.py
+>Import from upstream [the Save unsaved patch fix](https://github.com/GitExl/WhackEd4/commit/09f96aec505aa0da1aa542bf627aab64e0683cb2).
+
 \src\whacked4\ui\statesframe.py
 >Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).
