@@ -1,7 +1,7 @@
 ## Files changed from stock WhackEd 1.2.2(.5)
 
 \build-release-package.cmd
->TODO: Change version numbers.<br/>
+>Change "app_version".<br/>
 Change "set build_pat" and "set python_interpreter" from Python 3.7 to 2.7.<br/>
 "Inno Setup 5" to "Inno Setup 6"<br/>
 Add "-REDSKULL" to 7-zip instructions.
@@ -15,13 +15,13 @@ Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8df
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
-TODO: Change version numbers.<br/>
-Add "-REDSKULL" to "OutputBaseFilename".
+Change all three version numbers.<br/>
+Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
 
 \res\logo.png<br/>
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".<br/>
-TODO: Change version numbers.<br/>
+Change "APP_VERSION".<br/>
 Set "APP_BETA" to False.
 
 \src\whacked4\settingshandler.py
