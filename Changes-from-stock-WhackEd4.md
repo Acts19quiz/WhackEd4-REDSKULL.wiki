@@ -1,4 +1,4 @@
-## Files changed from stock WhackEd 1.2.2(.5)
+## Files changed from stock WhackEd4 1.2.2(.5)
 
 \build-release-package.cmd
 >Change "app_version".<br/>
@@ -42,7 +42,7 @@ Set "APP_BETA" to False.
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
 Add support for the MBF21 "fast" state.
 
-## Files changed from stock WhackEd 1.2.0
+## Files changed from stock WhackEd4 1.2.0
 
 \build-release-package.cmd
 >"Inno Setup 5" to "Inno Setup 6"<br/>
