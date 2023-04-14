@@ -11,12 +11,16 @@ Add "-REDSKULL" to 7-zip instructions.
 >Add " REDSKULL" to three different cases of "WhackEd4" (all but the first one).<br/>
 Update AboutDialogBase.<br/>
 Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
-Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).
+Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
+Add support for the MBF21 "fast" state.
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
 Change all three version numbers.<br/>
 Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
+
+\cfg\tables_*.json
+>Add "fastState" MBF21 information.
 
 \res\logo.png<br/>
 \src\whacked4\config.py
@@ -27,12 +31,16 @@ Set "APP_BETA" to False.
 \src\whacked4\settingshandler.py
 >Add in [the blank](https://github.com/GitExl/WhackEd4/commit/21e0691df86c37eae57668121c705ec17f3de3d3) [settings.json fix](https://github.com/GitExl/WhackEd4/commit/ef0451cd2044aea2dab4f9d445febbe18738efeb).
 
-\src\whacked4\ui\statesframe.py
->Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
-Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).
+\src\whacked4\dehacked\entries.py
+>Add support for the MBF21 "fast" state.
 
 \src\whacked4\ui\windows.py
 >Rebuilt with wxFormBuilder v3.9.0.
+
+\src\whacked4\ui\editors\statesframe.py
+>Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
+Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
+Add support for the MBF21 "fast" state.
 
 ## Files changed from stock WhackEd 1.2.0
 
