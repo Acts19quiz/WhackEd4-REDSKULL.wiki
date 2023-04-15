@@ -40,7 +40,7 @@ Set "APP_BETA" to False.
 \src\whacked4\dehacked\entries.py
 >Add support for the MBF21 "fast" state.
 
-\src\whacked4\dehacked\
+\src\whacked4\dehacked\patch.py
 >Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
 
 \src\whacked4\ui\mainwindow.py
