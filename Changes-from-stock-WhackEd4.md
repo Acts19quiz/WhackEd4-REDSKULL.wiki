@@ -37,6 +37,9 @@ Set "APP_BETA" to False.
 \src\whacked4\ui\windows.py
 >Rebuilt with wxFormBuilder v3.9.0.
 
+\src\whacked4\ui\dialogs\stringdialog.py
+>Remove non-extended DEH character limit.
+
 \src\whacked4\ui\editors\statesframe.py
 >Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
