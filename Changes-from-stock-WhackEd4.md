@@ -34,6 +34,9 @@ Set "APP_BETA" to False.
 \src\whacked4\dehacked\entries.py
 >Add support for the MBF21 "fast" state.
 
+\src\whacked4\ui\mainwindow.py
+>Add in [this commit](https://github.com/GitExl/WhackEd4/commit/6ab9e0a0bf9037ae9509ec56299d2873cb1f314d) to address a crash when opening and selecting "Recent files".
+
 \src\whacked4\ui\windows.py
 >Rebuilt with wxFormBuilder v3.9.0.
 
