@@ -22,6 +22,12 @@ Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
 \cfg\tables_*.json
 >Add "fastState" MBF21 information.
 
+\cfg\tables_doom19.json
+>Add Doom Legacy text strings.
+
+\cfg\tables_doom19u.json
+>Add Doom Legacy text strings.
+
 \res\logo.png<br/>
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".<br/>
