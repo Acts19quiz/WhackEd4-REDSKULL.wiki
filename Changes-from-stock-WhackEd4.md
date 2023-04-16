@@ -23,10 +23,13 @@ Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
 >Add "fastState" MBF21 information.
 
 \cfg\tables_doom19.json
->Add Doom Legacy text strings.
+>Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
 
 \cfg\tables_doom19u.json
->Add Doom Legacy text strings.
+>Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
+
+\cfg\tables_zdaemon.json
+>Add DEHEXTRA information.
 
 \res\logo.png<br/>
 \src\whacked4\config.py
