@@ -17,7 +17,7 @@ Add support for the MBF21 "fast" state.
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
 Change all three version numbers from 1.2.2.<br/>
-Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
+Add "-REDSKULL" to "AppName", "AppVerName" and "OutputBaseFilename".
 
 \cfg\tables_*.json
 >Add "fastState" MBF21 information.
