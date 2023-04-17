@@ -1,7 +1,7 @@
 ## Files changed from stock WhackEd4 1.2.2(.5)
 
 \build-release-package.cmd
->Change "app_version".<br/>
+>Change "app_version" from 1.2.2.<br/>
 Change "set build_pat" and "set python_interpreter" from Python 3.7 to 2.7.<br/>
 "Inno Setup 5" to "Inno Setup 6"<br/>
 Add "-REDSKULL" to 7-zip instructions.
@@ -16,7 +16,7 @@ Add support for the MBF21 "fast" state.
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
-Change all three version numbers.<br/>
+Change all three version numbers from 1.2.2.<br/>
 Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
 
 \cfg\tables_*.json
@@ -34,7 +34,7 @@ Add "-REDSKULL" to "AppVerName" and "OutputBaseFilename".
 \res\logo.png<br/>
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".<br/>
-Change "APP_VERSION".<br/>
+Change "APP_VERSION" from 1.2.2.<br/>
 Set "APP_BETA" to False.
 
 \src\whacked4\settingshandler.py
