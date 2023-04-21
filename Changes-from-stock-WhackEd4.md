@@ -12,7 +12,8 @@ Add "-REDSKULL" to 7-zip instructions.
 Update AboutDialogBase.<br/>
 Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
-Add support for the MBF21 "fast" state.
+Add support for the MBF21 "fast" state.<br/>
+>Add MBF21 infighting Thing properties.
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
@@ -20,7 +21,8 @@ Change all three version numbers from 1.2.2.<br/>
 Add "-REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" and "OutputBaseFilename".
 
 \cfg\tables_*.json
->Add "fastState" MBF21 information.
+>Add "fastState" MBF21 information.<br/>
+>Add MBF21 infighting Thing properties.
 
 \cfg\tables_doom19.json
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
@@ -41,7 +43,8 @@ Set "APP_BETA" to False.
 >Add in [the blank](https://github.com/GitExl/WhackEd4/commit/21e0691df86c37eae57668121c705ec17f3de3d3) [settings.json fix](https://github.com/GitExl/WhackEd4/commit/ef0451cd2044aea2dab4f9d445febbe18738efeb).
 
 \src\whacked4\dehacked\entries.py
->Add support for the MBF21 "fast" state.
+>Add support for the MBF21 "fast" state.<br/>
+>Add MBF21 infighting Thing properties.
 
 \src\whacked4\dehacked\patch.py
 >Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
@@ -59,6 +62,9 @@ Set "APP_BETA" to False.
 >Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
 Add support for the MBF21 "fast" state.
+
+\src\whacked4\ui\editors\thingsframe.py
+>Add MBF21 infighting Thing properties.
 
 ## Files changed from stock WhackEd4 1.2.0
 
