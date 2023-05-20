@@ -13,7 +13,7 @@ Update AboutDialogBase.<br/>
 Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
 Add support for the MBF21 "fast" state.<br/>
->Add MBF21 infighting Thing properties.
+>Add MBF21 infighting/splash Thing properties.
 
 \whacked4.iss
 >Downgrade Python 3.7 in [Files].<br/>
@@ -22,7 +22,7 @@ Add "-REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName"
 
 \cfg\tables_*.json
 >Add "fastState" MBF21 information.<br/>
->Add MBF21 infighting Thing properties.
+>Add MBF21 infighting/splash Thing properties.
 
 \cfg\tables_doom19.json
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
@@ -44,7 +44,7 @@ Set "APP_BETA" to False.
 
 \src\whacked4\dehacked\entries.py
 >Add support for the MBF21 "fast" state.<br/>
->Add MBF21 infighting Thing properties.
+>Add MBF21 infighting/splash Thing properties.
 
 \src\whacked4\dehacked\patch.py
 >Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
@@ -64,7 +64,7 @@ Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8df
 Add support for the MBF21 "fast" state.
 
 \src\whacked4\ui\editors\thingsframe.py
->Add MBF21 infighting Thing properties.
+>Add MBF21 infighting/splash Thing properties.
 
 ## Files changed from stock WhackEd4 1.2.0
 
