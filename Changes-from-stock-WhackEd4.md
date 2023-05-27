@@ -49,6 +49,9 @@ Set "APP_BETA" to False.
 \src\whacked4\dehacked\patch.py
 >Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
 
+\src\whacked4\doom\wad.py
+>Add detection for chex.wad and chex3.wad IWADs.
+
 \src\whacked4\ui\mainwindow.py
 >Add in [this commit](https://github.com/GitExl/WhackEd4/commit/6ab9e0a0bf9037ae9509ec56299d2873cb1f314d) to address a crash when opening and selecting "Recent files".
 
