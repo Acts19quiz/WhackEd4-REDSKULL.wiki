@@ -22,7 +22,7 @@ Add "-REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName"
 
 \cfg\tables_*.json
 >Add "fastState" MBF21 information.<br/>
->Add MBF21 infighting/splash Thing properties.
+Add MBF21 infighting/splash Thing properties.
 
 \cfg\tables_doom19.json
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
@@ -31,7 +31,8 @@ Add "-REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName"
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
 
 \cfg\tables_zdaemon.json
->Add DEHEXTRA information.
+>Add DEHEXTRA information.<br/>
+Fix "Rocket explosion style" not offering valid input options.
 
 \res\logo.png<br/>
 \src\whacked4\config.py
