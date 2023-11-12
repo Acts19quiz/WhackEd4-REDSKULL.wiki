@@ -1,5 +1,5 @@
-Detailed build instructions (Windows-only)
-------------
+## Detailed build instructions (Windows-only)
+
 * Download Python 2.7.18 (Python 3.x WILL NOT work!). https://www.python.org/downloads/release/python-2718/
   * Choose "Windows x86 MSI installer".
     * IMPORTANT! Even if you are on Windows 64-bit, this version of WhackEd is 32-bit-only, so everything you'll be downloading will be 32-bit versions.
