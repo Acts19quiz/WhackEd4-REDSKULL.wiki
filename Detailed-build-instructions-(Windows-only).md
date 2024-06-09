@@ -15,7 +15,7 @@
   * Open up "Command Prompt".
   * Wherever you downloaded "cx_Freeze-5.1.1-cp27-cp27m-win32.whl" to, type "cd " in Command Prompt, then the directory.
   * Type "pip2 install cx_Freeze-5.1.1-cp27-cp27m-win32.whl", and hit Enter.
-* We'll repeat the process we took with cx_Freeze to install PyAudio. https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio
+* We'll repeat the process we took with cx_Freeze to install PyAudio (note that [this link](http://web.archive.org/web/20231229130747/https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio) is from Internet Archive, and while they haven't archived the downloads, the main URLs are still valid for now).
   * Download "PyAudio-0.2.11-cp27-cp27m-win32.whl".
 * Now we need wxPython. https://pypi.org/project/wxPython/4.0.6/
   * Download "wxPython-4.0.6-cp27-cp27m-win32.whl".
