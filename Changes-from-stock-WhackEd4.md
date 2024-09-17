@@ -1,3 +1,16 @@
+## Files changed from stock WhackEd4 1.2.4
+
+\build-release-package.cmd
+>Change "set build_path" from 3.8 to 3.7.<br/>
+Change "python_interpreter" from -3 to -3.7.<br/>
+"Inno Setup 5" to "Inno Setup 6"
+
+\whacked4.iss
+>Change `Source: .\build\exe.win32-3.8\*.*;` to `Source: .\build\exe.win32-3.7\*.*;`.
+
+\src\whacked4\ui\editors\thingsframe.py
+>Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.
+
 ## Files changed from stock WhackEd4 1.2.2(.5)
 
 \build-release-package.cmd
