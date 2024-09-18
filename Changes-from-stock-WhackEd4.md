@@ -38,7 +38,9 @@ Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" 
 >Remove non-extended DEH character limit.
 
 \src\whacked4\ui\editors\thingsframe.py
->Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.
+>Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.<br/>
+Change `/ self.FIXED_UNIT` to `// self.FIXED_UNIT`.<br/>
+Add ` or key == 'radius' or key == 'height'` to `elif key == 'speed' and self.thing_is_projectile`.
 
 ## Files changed from stock WhackEd4 1.2.2(.5)
 
