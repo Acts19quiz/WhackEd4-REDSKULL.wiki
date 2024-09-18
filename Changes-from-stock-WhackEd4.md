@@ -3,10 +3,39 @@
 \build-release-package.cmd
 >Change "set build_path" from 3.8 to 3.7.<br/>
 Change "python_interpreter" from -3 to -3.7.<br/>
-"Inno Setup 5" to "Inno Setup 6"
+"Inno Setup 5" to "Inno Setup 6"<br/>
+Add "-REDSKULL" to 7-zip instructions.
+
+\README.md<br/>
+\whacked4.fbp
+>Add " REDSKULL" to four different cases of "WhackEd4" (all but the first one).<br/>
+Update AboutDialogBase.
 
 \whacked4.iss
->Change `Source: .\build\exe.win32-3.8\*.*;` to `Source: .\build\exe.win32-3.7\*.*;`.
+>Change `Source: .\build\exe.win32-3.8\*.*;` to `Source: .\build\exe.win32-3.7\*.*;`.<br/>
+Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" and "OutputBaseFilename".
+
+\cfg\tables_doom19.json
+>Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
+
+\cfg\tables_doom19u.json
+>Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
+
+\cfg\tables_zdaemon.json
+>Fix "Rocket explosion style" not offering valid input options.
+
+\res\logo.png<br/>
+\src\whacked4\config.py
+>Add " REDSKULL" to "APP_NAME = ".
+
+\src\whacked4\dehacked\patch.py
+>Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
+
+\src\whacked4\doom\wad.py
+>Add detection for chex.wad and chex3.wad IWADs.
+
+\src\whacked4\ui\dialogs\stringdialog.py
+>Remove non-extended DEH character limit.
 
 \src\whacked4\ui\editors\thingsframe.py
 >Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.
@@ -21,7 +50,7 @@ Add "-REDSKULL" to 7-zip instructions.
 
 \README.md<br/>
 \whacked4.fbp
->Add " REDSKULL" to three different cases of "WhackEd4" (all but the first one).<br/>
+>Add " REDSKULL" to four different cases of "WhackEd4" (all but the first one).<br/>
 Update AboutDialogBase.<br/>
 Add in [UI fix](https://github.com/GitExl/WhackEd4/commit/d15e62ef39084739ece16db22f8e0405c4c54938).<br/>
 Add in [Thing](https://github.com/GitExl/WhackEd4/commit/8f86eaec905731bbeb3a8dfe1dfe5478df2fa98f) [display 2x](https://github.com/GitExl/WhackEd4/commit/69835678111ebcaed376b45a89535e5d13a72bc4).<br/>
@@ -29,9 +58,9 @@ Add support for the MBF21 "fast" state.<br/>
 >Add MBF21 infighting/splash Thing properties.
 
 \whacked4.iss
->Downgrade Python 3.7 in [Files].<br/>
+>Downgrade Python 3.7 to 2.7 in [Files].<br/>
 Change all three version numbers from 1.2.2.<br/>
-Add "-REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" and "OutputBaseFilename".
+Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" and "OutputBaseFilename".
 
 \cfg\tables_*.json
 >Add "fastState" MBF21 information.<br/>
