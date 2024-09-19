@@ -52,7 +52,8 @@ Fix "Rocket explosion style" not offering valid input options.
 >Remove non-extended DEH character limit.
 
 \src\whacked4\ui\editors\statesframe.py
->Add support for the MBF21 "fast" state.
+>Add support for the MBF21 "fast" state.<br/>
+Change ◾ (or [u'\u25FE'](https://www.compart.com/en/unicode/U+25FE)) to proper [Unicode implementation](https://stackoverflow.com/questions/10569438/how-to-print-unicode-character-in-python).
 
 \src\whacked4\ui\editors\thingsframe.py
 >Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.<br/>
