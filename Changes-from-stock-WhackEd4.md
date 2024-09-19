@@ -9,11 +9,17 @@ Add "-REDSKULL" to 7-zip instructions.
 \README.md<br/>
 \whacked4.fbp
 >Add " REDSKULL" to four different cases of "WhackEd4" (all but the first one).<br/>
-Update AboutDialogBase.
+Update AboutDialogBase.<br/>
+Add support for the MBF21 "fast" state.<br/>
+>Add MBF21 infighting/splash Thing properties.
 
 \whacked4.iss
 >Change `Source: .\build\exe.win32-3.8\*.*;` to `Source: .\build\exe.win32-3.7\*.*;`.<br/>
 Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" and "OutputBaseFilename".
+
+\cfg\tables_*.json
+>Add "fastState" MBF21 information.<br/>
+Add MBF21 infighting/splash Thing properties.
 
 \cfg\tables_doom19.json
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
@@ -22,11 +28,16 @@ Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" 
 >Add DEHEXTRA, Doom Legacy, and ZDaemon text strings.
 
 \cfg\tables_zdaemon.json
->Fix "Rocket explosion style" not offering valid input options.
+>Add DEHEXTRA information.<br/>
+Fix "Rocket explosion style" not offering valid input options.
 
 \res\logo.png<br/>
 \src\whacked4\config.py
 >Add " REDSKULL" to "APP_NAME = ".
+
+\src\whacked4\dehacked\entries.py
+>Add support for the MBF21 "fast" state.<br/>
+>Add MBF21 infighting/splash Thing properties.
 
 \src\whacked4\dehacked\patch.py
 >Import from upstream a bug that mismatches whether or not to print "BETA" in patches.
@@ -34,13 +45,21 @@ Add "REDSKULL" to "AppName", "AppVerName", "DefaultDirName", "DefaultGroupName" 
 \src\whacked4\doom\wad.py
 >Add detection for chex.wad and chex3.wad IWADs.
 
+\src\whacked4\ui\windows.py
+>Rebuilt with wxFormBuilder v3.9.0.
+
 \src\whacked4\ui\dialogs\stringdialog.py
 >Remove non-extended DEH character limit.
+
+\src\whacked4\ui\editors\statesframe.py
+>Add support for the MBF21 "fast" state.
 
 \src\whacked4\ui\editors\thingsframe.py
 >Change `windows.THING_VAL_RADIUS` and `windows.THING_VAL_HEIGHT` from `'fixed'` to `'int'`.<br/>
 Change `/ self.FIXED_UNIT` to `// self.FIXED_UNIT`.<br/>
-Add ` or key == 'radius' or key == 'height'` to `elif key == 'speed' and self.thing_is_projectile`.
+Add ` or key == 'radius' or key == 'height'` to `elif key == 'speed' and self.thing_is_projectile`.<br/>
+Import commit [c13acd35](https://github.com/GitExl/WhackEd4/commit/c13acd357f394214d64f05368bbfc902e6fcfc6f) from upstream WhackEd4.<br/>
+>Add MBF21 infighting/splash Thing properties.
 
 ## Files changed from stock WhackEd4 1.2.2(.5)
 
